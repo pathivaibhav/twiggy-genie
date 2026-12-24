@@ -1,0 +1,57 @@
+/* Twiggy Genie — Warm Editorial Culinary Design System */
+:root {
+  /* Surfaces */
+  --bg-canvas: #f7f3ec;
+  --bg-canvas-deep: #efe9de;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #fbf9f5;
+  --bg-surface-warm: #f3ede2;
+  --bg-overlay: rgba(28, 25, 23, 0.42);
+
+  /* Ink */
+  --ink-primary: #1c1917;
+  --ink-secondary: #564e45;
+  --ink-muted: #6c6358;
+  --ink-on-accent: #fffaf5;
+
+  /* Borders */
+  --border-subtle: #e7dfd2;
+  --border-strong: #d5cab8;
+
+  /* Brand & Culinary Accents */
+  --accent: #c94a1e;
+  --accent-hover: #ae3d16;
+  --accent-soft: #fbefe9;
+  --accent-ring: rgba(201, 74, 30, 0.18);
+
+  --veg: #266a46;
+  --veg-soft: #eaf4ee;
+  --jain: #1d5b6e;
+  --jain-soft: #e9f2f5;
+  --amber: #b37412;
+  --amber-soft: #fcf3e3;
+  --danger: #a82828;
+  --danger-soft: #fbecec;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows — warm diffused editorial depth */
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05), 0 1px 2px rgba(28, 25, 23, 0.03);
+  --shadow-md: 0 10px 30px -10px rgba(42, 30, 18, 0.12), 0 2px 8px rgba(28, 25, 23, 0.04);
+  --shadow-lg: 0 24px 60px -18px rgba(42, 30, 18, 0.22);
+
+  /* Layout */
+  --nav-height: 64px;
+  --max-width: 1380px;
+}
